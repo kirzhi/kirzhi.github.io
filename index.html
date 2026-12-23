@@ -87,13 +87,14 @@
     gap: 14px;
   }
   .host-btn {
+    position: relative;
     flex: 1;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    padding: 14px 10px;
-    border-radius: 8px;
+    padding: 16px 12px;
+    border-radius: 10px;
     text-decoration: none;
     background: rgba(0, 229, 255, 0.12);
     border: 2px solid #00e5ff;
@@ -104,17 +105,40 @@
   .host-btn:hover, .host-btn:focus {
     background: #00e5ff;
     color: #090d16;
-    outline: 3px solid #ffcc00;
+    outline: 3px solid #ffffff;
     outline-offset: 2px;
   }
+  .host-btn.v2 {
+    background: rgba(255, 204, 0, 0.12);
+    border-color: #ffcc00;
+  }
+  .host-btn.v2:hover, .host-btn.v2:focus {
+    background: #ffcc00;
+    color: #090d16;
+    outline: 3px solid #00e5ff;
+    outline-offset: 2px;
+  }
+  .badge-tag {
+    position: absolute;
+    top: -10px;
+    right: 12px;
+    background: #ff1744;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 4px;
+    letter-spacing: 0.8px;
+  }
   .host-btn strong {
-    font-size: 18px;
+    font-size: 20px;
     font-weight: 800;
     margin-bottom: 4px;
   }
   .host-btn span {
     font-size: 12px;
-    opacity: 0.9;
+    font-weight: 600;
+    opacity: 0.92;
   }
   .kredit-bawah {
     position: absolute;
@@ -136,19 +160,20 @@
 </div>
 
 <div class="support-kanan">
-  SUBSCRIBE: <a href="https://www.youtube.com/@KirZhi_Games" target="_blank">KIRZHI GAMES YOUTUBE</a>
+  SUBSCRIBE: <a href="https://youtube.com" target="_blank">KIRZHI GAMES YOUTUBE</a>
 </div>
 
 <div class="menu-panel">
   <div class="menu-title">PILIH VERSI HOST FIRMWARE PS4 ANDA</div>
   <div class="menu-grid">
-    <a href="https://kirzhi.github.io/h3n/" class="host-btn" autofocus>
-      <strong>HOST FW 9.00 - 14.02</strong>
-      <span>Auto-Load GoldHEN (H3N)</span>
+    <a href="./h3n/" class="host-btn" autofocus>
+      <strong>HOST H3N</strong>
+      <span>FW 9.00 - 14.02 · Auto GoldHEN V2.4b19.2</span>
     </a>
-    <a href="https://kirzhi.github.io/1404/" class="host-btn">
-      <strong>HOST FW 9.00 - 14.04</strong>
-      <span>GoldHEN & HEN Terbaru (1404)</span>
+    <a href="./1404/" class="host-btn v2">
+      <div class="badge-tag">TERBARU</div>
+      <strong>HOST 1404</strong>
+      <span>FW 10.01 - 14.04 · Auto GoldHEN + Pro DMEM</span>
     </a>
   </div>
 </div>
