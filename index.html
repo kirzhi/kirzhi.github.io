@@ -119,18 +119,6 @@
     outline: 3px solid #00e5ff;
     outline-offset: 2px;
   }
-  .host-btn.soon {
-    opacity: 0.85;
-    border-color: #94a3b8;
-    background: rgba(15, 23, 42, 0.72);
-  }
-  .host-btn.soon:hover, .host-btn.soon:focus {
-    background: #334155;
-    color: #ffffff;
-    border-color: #00e5ff;
-    outline: 3px solid #ffcc00;
-    outline-offset: 2px;
-  }
   .badge-tag {
     position: absolute;
     top: -10px;
@@ -142,9 +130,6 @@
     padding: 2px 8px;
     border-radius: 4px;
     letter-spacing: 0.8px;
-  }
-  .badge-tag.gray {
-    background: #475569;
   }
   .host-btn strong {
     font-size: 20px;
@@ -165,80 +150,6 @@
     color: #b0bec5;
     text-shadow: 1px 1px 4px #000000;
     z-index: 10;
-  }
-  /* Custom Modal Notifikasi */
-  .modal-overlay {
-    display: none;
-    position: fixed;
-    inset: 0;
-    background: rgba(5, 8, 15, 0.82);
-    align-items: center;
-    justify-content: center;
-    z-index: 100;
-    padding: 20px;
-  }
-  .modal-overlay.show {
-    display: flex;
-  }
-  .modal-box {
-    width: 100%;
-    max-width: 520px;
-    background: linear-gradient(145deg, #111827, #090d16);
-    border: 2px solid #ffcc00;
-    border-radius: 16px;
-    padding: 28px 24px;
-    text-align: center;
-    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.9);
-  }
-  .modal-badge {
-    display: inline-block;
-    background: #ff1744;
-    color: #fff;
-    font-size: 11px;
-    font-weight: 800;
-    padding: 4px 12px;
-    border-radius: 20px;
-    letter-spacing: 1px;
-    margin-bottom: 14px;
-  }
-  .modal-warn {
-    font-size: 20px;
-    font-weight: 800;
-    color: #ffcc00;
-    line-height: 1.4;
-    margin-bottom: 10px;
-  }
-  .modal-sub {
-    font-size: 14px;
-    color: #e2e8f0;
-    margin-bottom: 18px;
-    line-height: 1.6;
-  }
-  .modal-holiday {
-    background: rgba(0, 229, 255, 0.12);
-    border: 1px solid rgba(0, 229, 255, 0.35);
-    border-radius: 10px;
-    padding: 12px;
-    font-size: 14px;
-    font-weight: 700;
-    color: #00e5ff;
-    line-height: 1.6;
-    margin-bottom: 20px;
-  }
-  .modal-close {
-    background: linear-gradient(90deg, #00e5ff, #38bdf8);
-    color: #090d16;
-    border: none;
-    border-radius: 8px;
-    padding: 12px 32px;
-    font-size: 14px;
-    font-weight: 800;
-    cursor: pointer;
-    letter-spacing: 0.5px;
-  }
-  .modal-close:focus {
-    outline: 3px solid #ffffff;
-    outline-offset: 2px;
   }
 </style>
 </head>
@@ -261,48 +172,20 @@
       <span>FW 5.05 &amp; 9.00 - 14.02 · GoldHEN v2.4b19.3</span>
     </a>
     <a href="./1404/" class="host-btn v2">
-      <div class="badge-tag">TERBARU</div>
       <strong>HOST 1404</strong>
       <span>FW 10.01 - 14.04 · GoldHEN v2.4b19.3 + Pro DMEM</span>
     </a>
-    <button type="button" class="host-btn soon" id="btn-1405" onclick="bukaInfo1405()">
-      <div class="badge-tag gray">COMING SOON</div>
-      <strong>HOST 1405</strong>
-      <span>Klik untuk Info Firmware 14.05</span>
-    </button>
+    <a href="./update/" class="host-btn v2">
+      <div class="badge-tag">TERBARU</div>
+      <strong>HOST UPDATE</strong>
+      <span>FW 10.01-14.05 GoldHEN V2.4b19.3</span>
+    </a>
   </div>
 </div>
 
 <div class="kredit-bawah">
   OFFICIAL PS4 EXPLOIT HOST BY KIRZHI GAMES
 </div>
-
-<!-- Pop-up Notifikasi 14.05 -->
-<div class="modal-overlay" id="modal-1405" onclick="tutupInfo1405(event)">
-  <div class="modal-box" onclick="event.stopPropagation()">
-    <div class="modal-badge">INFO PENTING PS4 HEN</div>
-    <div class="modal-warn">JANGAN UPDATE FIRMWARE DI ATAS 14.05!</div>
-    <div class="modal-sub">TUNGGU DALAM WAKTU DEKAT UNTUK RILIS EXPLOIT TERBARU.</div>
-    <div class="modal-holiday">
-      SELAMAT BERLIBUR AKHIR TAHUN 2026<br>
-      SELAMAT NATAL DAN TAHUN BARU 2027 🎉🎄✨
-    </div>
-    <button type="button" class="modal-close" id="btn-tutup-modal" onclick="tutupInfo1405()">OKE, MENGERTI (TEKAN X)</button>
-  </div>
-</div>
-
-<script>
-  function bukaInfo1405() {
-    var modal = document.getElementById('modal-1405');
-    modal.className = 'modal-overlay show';
-    document.getElementById('btn-tutup-modal').focus();
-  }
-  function tutupInfo1405() {
-    var modal = document.getElementById('modal-1405');
-    modal.className = 'modal-overlay';
-    document.getElementById('btn-1405').focus();
-  }
-</script>
 
 </body>
 </html>
